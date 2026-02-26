@@ -443,9 +443,11 @@ Archivo de ejemplo: [.env.example](/Users/642studio/VeridisMI/.env.example)
 ```bash
 npm install
 cp .env.example .env
+npm run db:up
 npm run migrate
 npm run dev
 ```
+
 
 Comandos útiles:
 

@@ -53,6 +53,8 @@ export class OutboxPublisher {
           );
         }
       }
+    } catch (error) {
+      this.logger.error({ error }, "outbox_flush_failed");
     } finally {
       this.running = false;
     }
