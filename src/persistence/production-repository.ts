@@ -62,7 +62,7 @@ const toDbProject = (project: Project) => ({
   updatedAt: project.updatedAt,
 });
 
-const toJson = (value: unknown): unknown => value;
+const toJson = (value: unknown): string => JSON.stringify(value ?? null);
 
 const eventTopic = (eventName: string, version = 1): string => `veridis.${eventName}.v${version}`;
 
